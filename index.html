@@ -156,7 +156,7 @@
             "jobTitle": "Freelance Full-Stack Developer",
             "description": "Full-stack developer with more than four years of commercial experience building websites, web apps, Android apps and desktop software for small businesses.",
             "email": "mailto:ajayshanmugavel2002@gmail.com",
-            "sameAs": ["https://www.linkedin.com/in/ajay-s-81876724a"],
+            "sameAs": ["https://www.linkedin.com/in/ajay-s-81876724a", "https://www.freelancer.com/u/ajays1608"],
             "knowsAbout": [
               "Full-stack web development",
               "React",
@@ -170,7 +170,10 @@
               "Marketing strategy",
               "Business growth",
               "Business automation",
-              "Workflow automation"
+              "Workflow automation",
+              "Offline face recognition",
+              ".NET MAUI",
+              "NuGet library development"
             ]
           },
           {
@@ -495,6 +498,17 @@
         box-shadow: 0 18px 46px -22px #1a053899;
         color: var(--ink);
       }
+.vb{position:relative;display:inline-flex;align-items:center;justify-content:center;width:1.15em;height:1.15em;margin-left:.4em;vertical-align:-.18em;flex:none;font-size:inherit;line-height:1;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.vb svg{width:100%;height:100%;display:block;filter:drop-shadow(0 1px 3px #0a66c266);transition:transform .2s}
+.vb:hover svg,.vb:focus-visible svg{transform:scale(1.15)}
+.vb:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:6px}
+.vb::after{content:attr(data-tip);position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,-4px);background:#0a66c2;color:#fff;font:600 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0;white-space:nowrap;padding:9px 12px;border-radius:10px;box-shadow:0 10px 28px -8px #0007;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,transform .18s,visibility .18s;z-index:100}
+.vb:hover::after,.vb:focus-visible::after{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.brand{display:inline-flex;align-items:center}
+.brand .vb{font-size:15px;margin-left:6px}
+.ft-brand .brand .vb{font-size:20px}
+@media (max-width:600px){.vb::after{left:0;transform:translate(0,-4px)}.vb:hover::after,.vb:focus-visible::after{transform:translate(0,0)}}
+      .fl-ic{width:1.2em;height:1.2em;display:block;object-fit:contain}
       .logo {
         display: inline-flex;
         align-items: center;
@@ -3075,6 +3089,76 @@
           #f5b51b;
         box-shadow: 0 0 0 2px var(--p1);
       }
+      .rw.rw-feat {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        grid-template-rows: none;
+        grid-template-columns: 1.5fr 1fr;
+        column-gap: clamp(24px, 4vw, 56px);
+        align-items: center;
+      }
+      .rw-feat .rw-top {
+        grid-column: 1 / -1;
+      }
+      .rw-feat .rw-side {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        grid-column: 2;
+        grid-row: 2 / span 3;
+      }
+      .rw-feat .rw-main {
+        grid-column: 1;
+        grid-row: 2 / span 3;
+      }
+      .rw:hover .rw-ic.rw-fg,
+      .rw-ic.rw-fg {
+        background: #fff url("assets/faceguard-icon.webp") center / cover no-repeat;
+        box-shadow: 0 0 0 2px var(--p1);
+      }
+      .rw .rw-ms {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        margin: 0;
+        font: 500 13.5px/1.45 var(--body);
+        color: var(--muted);
+      }
+      .rw .rw-ms img {
+        width: 18px;
+        height: 18px;
+        flex: none;
+        margin-top: 1px;
+      }
+      .rw .rw-ms strong {
+        color: var(--p5);
+        font-weight: 700;
+      }
+      .rw-nug {
+        width: 18px;
+        height: 18px;
+        display: block;
+      }
+      .rw-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .rw-chips li {
+        padding: 7px 12px;
+        border-radius: 999px;
+        background: var(--p1);
+        color: var(--p5);
+        font: 600 13px/1 var(--body);
+      }
+      .rw-acts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
       .rw-live {
         display: inline-flex;
         align-items: center;
@@ -3107,9 +3191,16 @@
           row-gap: 16px;
         }
         .rw,
+        .rw.rw-feat,
         .rw-grid .rw:nth-child(4),
         .rw-grid .rw:nth-child(5) {
           grid-column: auto;
+        }
+        .rw.rw-feat {
+          display: block;
+        }
+        .rw-feat .rw-side {
+          margin-top: 18px;
         }
         .rw {
           grid-row: auto;
@@ -3617,9 +3708,9 @@
     <div class="prog" id="prog"></div>
 
     <header class="bar" id="bar">
-      <a class="logo" href="#top" aria-label="Ajay S, home"
+      <span class="brand"><a class="logo" href="#top" aria-label="Ajay S, home"
         ><span role="img" aria-hidden="true"></span>Ajay S</a
-      >
+      ><a class="vb" href="https://www.linkedin.com/in/ajay-s-81876724a" target="_blank" rel="noopener noreferrer" data-tip="Identity verified by LinkedIn" aria-label="Identity verified by LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.5 3.5 4.8v6.4c0 5.1 3.5 9.3 8.5 11.3 5-2 8.5-6.2 8.5-11.3V4.8z" fill="#0a66c2"/><path d="m7.8 12.2 3.1 3.1 5.4-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span>
       <nav class="nav" aria-label="Sections">
         <a href="#work">Work</a><a href="#services">Services</a
         ><a href="#process">Process</a><a href="#about">About</a>
@@ -3662,7 +3753,7 @@
               >
             </h1>
             <p class="lede">
-              I'm <strong>Ajay S</strong>, a full-stack developer with 4+ years
+              I'm <strong>Ajay S</strong><a class="vb" href="https://www.linkedin.com/in/ajay-s-81876724a" target="_blank" rel="noopener noreferrer" data-tip="Identity verified by LinkedIn" aria-label="Identity verified by LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.5 3.5 4.8v6.4c0 5.1 3.5 9.3 8.5 11.3 5-2 8.5-6.2 8.5-11.3V4.8z" fill="#0a66c2"/><path d="m7.8 12.2 3.1 3.1 5.4-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>, a full-stack developer with 4+ years
               of experience building
               <strong
                 >business websites, web apps, Android apps and desktop
@@ -3970,7 +4061,7 @@
                     <p class="pjc-res" hidden></p>
                     <a
                       class="pjc-go"
-                      href="https://aquilainnovations.in/sample/pavcat/"
+                      href="https://pavithracaterers.com/"
                       target="_blank"
                       rel="noopener noreferrer"
                       >Visit website
@@ -4496,11 +4587,46 @@
             <span class="eb"><i class="fa-solid fa-star"></i>Recent works</span>
             <h2>A little more about me.</h2>
             <p>
-              Industry work, teaching, mentoring, support and research: the
-              experience I bring to your project.
+              Industry work, my own published library, teaching, mentoring,
+              support and research: the experience I bring to your project.
             </p>
           </div>
           <div class="rw-grid">
+            <article class="rw rw-feat">
+              <div class="rw-top">
+                <span class="rw-ic rw-fg" role="img" aria-label="FaceGuard logo"></span>
+                <span class="rw-tag rw-live"><i></i>Published on NuGet</span>
+              </div>
+              <div class="rw-main">
+                <h3>FaceGuard: Offline Face Verification Library</h3>
+                <span class="rw-org">My own open-source .NET library · Android &amp; Windows</span>
+                <p>
+                  A lightweight NuGet package that registers and verifies faces
+                  entirely on the device, with anti-spoofing, geofencing and
+                  device-integrity checks. No server, no cloud, no uploads.
+                </p>
+              </div>
+              <div class="rw-side">
+                <ul class="rw-chips" aria-label="FaceGuard features">
+                  <li>100% offline</li>
+                  <li>Spoof detection</li>
+                  <li>GPS geofencing</li>
+                  <li>Microsoft .NET MAUI</li>
+                </ul>
+                <div class="rw-acts">
+                  <a class="btn btn-a btn-s" href="https://faceguardlib.vercel.app/" target="_blank" rel="noopener noreferrer"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i>Visit website</a
+                  >
+                  <a class="btn btn-g btn-s" href="https://www.nuget.org/packages/FaceGuard/" target="_blank" rel="noopener noreferrer"
+                    ><img class="rw-nug" src="assets/nuget-logo.webp" width="18" height="18" alt="" aria-hidden="true" />View on NuGet</a
+                  >
+                </div>
+                <p class="rw-ms">
+                  <img src="assets/microsoft-logo.webp" width="18" height="18" alt="Microsoft logo" loading="lazy" decoding="async" />
+                  <span>Hosted on <strong>NuGet</strong>, Microsoft's package registry for .NET</span>
+                </p>
+              </div>
+            </article>
             <article class="rw">
               <div class="rw-top">
                 <span
@@ -5174,6 +5300,24 @@
                     ><i class="fa-solid fa-arrow-up-right-from-square"></i></a
                 ></span>
               </div>
+              <div class="ct">
+                <span class="ci"><img class="fl-ic" src="assets/freelancer-sm.png" alt="" width="20" height="20" loading="lazy" decoding="async"></span>
+                <div>
+                  <small>Freelancer</small
+                  ><span class="val" id="v-fl"
+                    >freelancer.com/u/ajays1608</span
+                  >
+                </div>
+                <span class="acts"
+                  ><a
+                    class="btn btn-g btn-s"
+                    href="https://www.freelancer.com/u/ajays1608"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Open Freelancer profile"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i></a
+                ></span>
+              </div>
               <div class="nc">
                 <i class="fa-solid fa-circle-info"></i
                 ><span>Working remotely, worldwide.</span>
@@ -5188,9 +5332,9 @@
       <div class="wrap">
         <div class="ft-grid">
           <div class="ft-brand">
-            <a class="ft-logo" href="#top" aria-label="Ajay S, back to top"
+            <span class="brand"><a class="ft-logo" href="#top" aria-label="Ajay S, back to top"
               ><span role="img" aria-hidden="true"></span>Ajay S</a
-            >
+            ><a class="vb" href="https://www.linkedin.com/in/ajay-s-81876724a" target="_blank" rel="noopener noreferrer" data-tip="Identity verified by LinkedIn" aria-label="Identity verified by LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.5 3.5 4.8v6.4c0 5.1 3.5 9.3 8.5 11.3 5-2 8.5-6.2 8.5-11.3V4.8z" fill="#0a66c2"/><path d="m7.8 12.2 3.1 3.1 5.4-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span>
             <p>Websites and apps that help your business grow.</p>
             <span class="soc"
               ><a
@@ -5199,6 +5343,12 @@
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
                 ><i class="fa-brands fa-linkedin-in"></i></a
+              ><a
+                href="https://www.freelancer.com/u/ajays1608?sb=t"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Freelancer"
+                ><img class="fl-ic" src="assets/freelancer-sm.png" alt="" width="20" height="20" loading="lazy" decoding="async"></a
               ><a
                 href="https://wa.me/918754857015"
                 target="_blank"
@@ -5219,7 +5369,7 @@
           </nav>
         </div>
         <div class="ft-bar">
-          <span>© <span id="yr">2026</span> Ajay S. All rights reserved.</span>
+          <span>© <span id="yr">2026</span> Ajay S<a class="vb" href="https://www.linkedin.com/in/ajay-s-81876724a" target="_blank" rel="noopener noreferrer" data-tip="Identity verified by LinkedIn" aria-label="Identity verified by LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.5 3.5 4.8v6.4c0 5.1 3.5 9.3 8.5 11.3 5-2 8.5-6.2 8.5-11.3V4.8z" fill="#0a66c2"/><path d="m7.8 12.2 3.1 3.1 5.4-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>. All rights reserved.</span>
           <a class="ft-top" href="#top"
             >Back to top<i class="fa-solid fa-arrow-up"></i
           ></a>
